@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>LNJ Foxwoods — Portfolio Review 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+--bg:#faf8f4;--bg2:#f2efe8;--bg3:#e8e4db;--bg4:#d9d4c8;
+--text:#1a2744;--text2:#3d4f6a;--text3:#7a8599;
+--accent:#c9a84c;--accent2:#a68a3a;
+--border:rgba(26,39,68,0.12);--border2:rgba(26,39,68,0.06);
+--blue:#2d5a8e;--blue-soft:rgba(45,90,142,0.08);--blue-border:rgba(45,90,142,0.25);
+--green:#6b7c5e;--green-soft:rgba(107,124,94,0.08);--green-border:rgba(107,124,94,0.25);
+--coral:#9e6b5c;--coral-soft:rgba(158,107,92,0.08);--coral-border:rgba(158,107,92,0.25);
+--purple:#2d4a7a;--purple-soft:rgba(45,74,122,0.08);--purple-border:rgba(45,74,122,0.25);
+--amber:#b8924a;--amber-soft:rgba(184,146,74,0.08);--amber-border:rgba(184,146,74,0.25);
+--teal:#c9a84c;--teal-soft:rgba(201,168,76,0.08);--teal-border:rgba(201,168,76,0.25);
+--red:#8e4a4a;
+--gray:#7a8599;--gray-soft:rgba(122,133,153,0.1);
+--navy:#1a2744;--navy-soft:rgba(26,39,68,0.06);
+--gold:#c9a84c;--gold-soft:rgba(201,168,76,0.1);
+--font-display:'Cormorant Garamond',Georgia,serif;
+--font-body:'DM Sans','Helvetica Neue',sans-serif;
+}
+html{font-size:16px;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);overflow:hidden;height:100vh;height:100dvh}
+
+/* NAVIGATION */
+.nav{position:fixed;top:0;left:0;right:0;height:52px;background:rgba(26,39,68,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,0.2);display:flex;align-items:center;justify-content:space-between;padding:0 32px;z-index:100}
+.nav-brand{font-family:var(--font-display);font-size:17px;font-weight:500;letter-spacing:0.02em;color:#c9a84c}
+.nav-controls{display:flex;align-items:center;gap:16px}
+.nav-dots{display:flex;gap:6px;align-items:center}
+.nav-dot{width:7px;height:7px;border-radius:50%;background:rgba(201,168,76,0.3);cursor:pointer;transition:all 0.3s;position:relative}
+.nav-dot::before{content:'';position:absolute;inset:-8px;border-radius:50%}
+.nav-dot.active{background:var(--gold);width:22px;border-radius:4px}
+.nav-dot:hover{background:rgba(201,168,76,0.6)}
+.nav-btn{background:none;border:1px solid rgba(201,168,76,0.25);color:rgba(201,168,76,0.6);width:38px;height:38px;border-radius:8px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s;font-size:16px}
+.nav-btn:hover{border-color:var(--gold);color:var(--gold)}
+.nav-label{font-size:11px;color:rgba(201,168,76,0.5);letter-spacing:0.08em;text-transform:uppercase}
+
+/* SLIDE CONTAINER */
+.slides{height:100vh;height:100dvh;overflow:hidden;position:relative}
+.slide{position:absolute;top:52px;left:0;right:0;bottom:0;overflow-y:auto;padding:44px 60px 60px;opacity:0;transform:translateX(30px);transition:opacity 0.45s cubic-bezier(0.4,0,0.2,1),transform 0.45s cubic-bezier(0.4,0,0.2,1);pointer-events:none;visibility:hidden;scrollbar-width:thin;scrollbar-color:var(--bg4) transparent}
+.slide.active{opacity:1;transform:translateX(0);pointer-events:auto;visibility:visible}
+.slide.exit-left{opacity:0;transform:translateX(-30px)}
+
+/* TYPOGRAPHY */
+h1{font-family:var(--font-display);font-size:clamp(36px,5vw,52px);font-weight:400;line-height:1.15;color:var(--text)}
+h2{font-family:var(--font-display);font-size:clamp(26px,3.5vw,38px);font-weight:400;line-height:1.2;color:var(--text);margin-bottom:6px}
+h3{font-family:var(--font-body);font-size:12px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--text3);margin-bottom:16px}
+.subtitle{font-size:16px;color:var(--text2);font-weight:300;line-height:1.65;max-width:580px}
+.label{font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--text3)}
+.divider{width:40px;height:1.5px;background:var(--gold);margin:20px 0;opacity:0.6}
+
+/* METRIC CARDS */
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;margin:24px 0;background:var(--border2);border-radius:12px;overflow:hidden;border:1px solid var(--border2)}
+.metric{background:var(--bg);padding:20px 22px}
+.metric .label{margin-bottom:6px}
+.metric .value{font-family:var(--font-display);font-size:30px;font-weight:400;color:var(--text)}
+.metric .value.accent{color:var(--gold)}
+.metric .change{font-size:12px;margin-top:4px;color:var(--text3)}
+.metric .change.neg{color:var(--coral)}
+.metric .change.pos{color:var(--green)}
+
+/* VENN DIAGRAM */
+.venn-container{position:relative;width:100%;max-width:700px;height:510px;margin:24px auto 0}
+.venn-circle{position:absolute;border-radius:50%;border:1.5px solid;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:all 0.3s}
+.venn-usa{width:400px;height:400px;left:5px;top:15px;background:rgba(26,39,68,0.06);border-color:rgba(26,39,68,0.2)}
+.venn-eur{width:320px;height:320px;left:255px;top:0px;background:rgba(201,168,76,0.06);border-color:rgba(201,168,76,0.25)}
+.venn-aus{width:225px;height:225px;left:320px;top:265px;background:rgba(158,107,92,0.06);border-color:rgba(158,107,92,0.25)}
+.venn-label{font-family:var(--font-display);font-size:18px;font-weight:500}
+.venn-count{font-family:var(--font-display);font-size:17px;font-weight:400;color:var(--text2)}
+.venn-sub{font-size:13px;color:var(--text3);text-align:center;line-height:1.55;margin-top:5px}
+.venn-usa .venn-label{color:var(--navy)}
+.venn-eur .venn-label{color:var(--gold)}
+.venn-aus .venn-label{color:var(--coral)}
+
+/* PIPELINE */
+.pipeline{display:flex;align-items:center;justify-content:center;gap:0;margin:36px 0;flex-wrap:wrap}
+.pipe-stage{display:flex;flex-direction:column;align-items:center;gap:6px}
+.pipe-circle{border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1.5px solid;transition:all 0.3s}
+.pipe-circle .count{font-family:var(--font-display);font-size:26px;font-weight:400}
+.pipe-circle .type{font-size:9px;font-weight:500;letter-spacing:0.05em;text-transform:uppercase}
+.pipe-arrow{color:var(--text3);font-size:18px;margin:0 3px;align-self:center;opacity:0.4}
+.pipe-return{text-align:center;color:var(--text3);font-size:12px;margin-top:10px;font-style:italic}
+
+/* STRATEGY CARDS */
+.strat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}
+.strat-card{background:var(--bg);border:1px solid var(--border2);border-radius:12px;padding:22px 26px;position:relative;overflow:hidden;transition:all 0.3s}
+.strat-card:hover{border-color:var(--border);box-shadow:0 2px 12px rgba(0,0,0,0.04)}
+.strat-card .bar{position:absolute;top:0;left:0;width:100%;height:2.5px}
+.strat-card .strat-label{font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:6px}
+.strat-card .strat-count{font-family:var(--font-display);font-size:42px;font-weight:300;line-height:1}
+.strat-card .strat-desc{font-size:13px;color:var(--text2);margin-top:8px;line-height:1.5}
+.strat-pills{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.strat-pill{font-size:10px;padding:3px 9px;border-radius:20px;font-weight:500}
+
+/* PROPORTION BAR */
+.prop-bar{display:flex;height:5px;border-radius:3px;overflow:hidden;margin:20px 0 6px}
+.prop-legend{display:flex;gap:18px;font-size:11px;color:var(--text3)}
+
+/* EXPANDABLE SECTIONS */
+.expand-section{background:var(--bg);border:1px solid var(--border2);border-radius:12px;margin:14px 0;overflow:hidden;transition:all 0.3s}
+.expand-section:hover{border-color:var(--border)}
+.expand-header{padding:16px 22px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;user-select:none;min-height:52px}
+.expand-header h4{font-size:14px;font-weight:500;color:var(--text)}
+.expand-meta{display:flex;gap:10px;align-items:center}
+.expand-meta .tag{font-size:11px;padding:3px 10px;border-radius:8px;font-weight:500}
+.expand-chevron{color:var(--text3);font-size:16px;transition:transform 0.3s}
+.expand-section.open .expand-chevron{transform:rotate(180deg)}
+.expand-body{max-height:0;overflow:hidden;transition:max-height 0.5s cubic-bezier(0.4,0,0.2,1)}
+.expand-section.open .expand-body{max-height:2000px}
+.expand-content{padding:0 22px 18px}
+
+/* TABLE */
+.data-table{width:100%;border-collapse:collapse;font-size:13px}
+.data-table th{text-align:left;padding:8px 10px;font-size:10px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text3);border-bottom:1px solid var(--border)}
+.data-table td{padding:9px 10px;border-bottom:1px solid var(--border2);color:var(--text2)}
+.data-table tr:hover td{color:var(--text);background:var(--bg2)}
+.data-table .mono{font-variant-numeric:tabular-nums}
+.data-table .highlight{color:var(--navy);font-weight:500}
+.sort-hdr{cursor:pointer;user-select:none;transition:color 0.2s}
+.sort-hdr:hover{color:var(--text)!important}
+.sort-icon{font-size:10px;opacity:0.6}
+
+/* CHART AREA */
+.chart-wrap{position:relative;height:260px;margin:20px 0;max-width:100%}
+
+/* TITLE SLIDE */
+.title-slide{display:flex;flex-direction:column;justify-content:center;min-height:calc(100vh - 120px);min-height:calc(100dvh - 120px)}
+.title-slide .eyebrow{font-size:12px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--text3);margin-bottom:16px}
+.title-slide .rule{width:48px;height:1.5px;background:var(--gold);margin:20px 0;opacity:0.6}
+
+/* TWO COLUMN */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+
+/* BOTTOM SUMMARY BAR */
+.summary-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border2);border-radius:10px;overflow:hidden;border:1px solid var(--border2);margin-top:20px}
+.summary-bar .cell{background:var(--bg);padding:14px 16px;text-align:center}
+.summary-bar .cell .val{font-family:var(--font-display);font-size:22px;font-weight:400;color:var(--text)}
+.summary-bar .cell .lbl{font-size:10px;color:var(--text3);letter-spacing:0.06em;text-transform:uppercase;margin-top:2px}
+
+/* LOCATION CHIPS */
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:12px;color:var(--text2)}
+.loc-chip{padding:7px 11px;background:var(--bg2);border-radius:8px;display:flex;justify-content:space-between}
+.loc-chip span{color:var(--text3)}
+
+/* COMP BARS */
+.comp-row{display:flex;justify-content:space-between;align-items:center;padding:7px 11px;background:var(--bg2);border-radius:8px;margin-bottom:5px;font-size:13px}
+.comp-bar-wrap{display:flex;align-items:center;gap:8px}
+.comp-bar-track{width:80px;height:4px;background:var(--bg4);border-radius:2px}
+.comp-bar-fill{height:100%;border-radius:2px}
+.comp-count{color:var(--text3);min-width:24px;text-align:right;font-variant-numeric:tabular-nums;font-size:12px}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.slide.active .animate{animation:fadeUp 0.5s ease forwards}
+.slide.active .animate.d1{animation-delay:0.08s;opacity:0}
+.slide.active .animate.d2{animation-delay:0.16s;opacity:0}
+.slide.active .animate.d3{animation-delay:0.24s;opacity:0}
+.slide.active .animate.d4{animation-delay:0.32s;opacity:0}
+.slide.active .animate.d5{animation-delay:0.4s;opacity:0}
+
+
+/* iPad landscape */
+@media(max-width:1100px){
+.slide{padding:36px 40px 52px}
+.pipeline{flex-wrap:wrap;gap:4px}
+.venn-container{max-width:580px}
+}
+
+/* iPad portrait + smaller tablets */
+@media(max-width:900px){
+.slide{padding:28px 24px 44px}
+.two-col,.strat-grid{grid-template-columns:1fr}
+.venn-container{height:340px;max-width:460px}
+.venn-usa{width:275px;height:275px;left:0}
+.venn-eur{width:225px;height:225px;left:160px}
+.venn-aus{width:165px;height:165px;left:215px;top:205px}
+.summary-bar{grid-template-columns:1fr 1fr}
+.nav{padding:0 20px}
+.nav-label{display:none}
+.pipeline{justify-content:center!important}
+.metrics{grid-template-columns:repeat(2,1fr)}
+.data-table{font-size:12px}
+.data-table th,.data-table td{padding:7px 6px}
+}
+
+/* iPhone / small mobile */
+@media(max-width:480px){
+.slide{padding:20px 16px 36px}
+.nav{height:46px;padding:0 14px}
+.nav-brand{font-size:15px}
+.nav-btn{width:44px;height:44px;font-size:16px}
+.nav-dots{gap:4px}
+.slide{top:46px}
+h1{font-size:32px}
+h2{font-size:24px}
+.subtitle{font-size:14px}
+.title-slide{min-height:calc(100vh - 100px);min-height:calc(100dvh - 100px)}
+.metrics{grid-template-columns:1fr 1fr;gap:1px}
+.metric{padding:14px 14px}
+.metric .value{font-size:24px}
+.summary-bar{grid-template-columns:1fr 1fr}
+.summary-bar .cell .val{font-size:18px}
+.venn-container{height:280px;max-width:320px}
+.venn-usa{width:220px;height:220px;left:0;top:20px}
+.venn-eur{width:185px;height:185px;left:125px;top:0}
+.venn-aus{width:135px;height:135px;left:180px;top:175px}
+.venn-count{font-size:15px}
+.venn-label{font-size:15px}
+.venn-sub{font-size:10px;line-height:1.4}
+.pipeline{gap:2px;margin:16px 0}
+.pipe-circle{transform:scale(0.8)}
+.pipe-arrow{font-size:14px;margin:0 1px}
+.two-col{gap:24px}
+.expand-header{padding:12px 14px;min-height:48px}
+.expand-content{padding:0 14px 14px}
+.strat-card .strat-count{font-size:32px}
+.prop-legend{font-size:10px;gap:10px;flex-wrap:wrap}
+.chart-wrap{height:200px}
+.loc-grid{grid-template-columns:1fr}
+.data-table{min-width:400px;font-size:11px}
+.data-table th,.data-table td{padding:6px 5px}
+}
+
+/* Touch & iOS Safari fixes */
+@supports(-webkit-touch-callout:none){
+.slide{-webkit-overflow-scrolling:touch;display:none!important;opacity:1!important;transform:none!important;transition:none!important;position:absolute;visibility:hidden!important}
+.slide.active{display:block!important;visibility:visible!important}
+body{-webkit-text-size-adjust:100%}
+}
+
+/* Ensure tables scroll horizontally on narrow views */
+.expand-content{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.data-table{min-width:480px}
+
+/* iPhone data table override */
+@media(max-width:480px){
+.data-table{min-width:400px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+<div class="nav-brand">LNJ Foxwoods</div>
+<div class="nav-controls">
+<span class="nav-label" id="slideLabel">Overview</span>
+<div class="nav-dots" id="navDots"></div>
+<button class="nav-btn" onclick="prevSlide()">&#8592;</button>
+<button class="nav-btn" onclick="nextSlide()">&#8594;</button>
+</div>
+</nav>
+
+<div class="slides" id="slidesContainer">
+
+<!-- SLIDE 0: TITLE -->
+<div class="slide active" data-label="Overview">
+<div class="title-slide">
+<div class="eyebrow animate" style="color:var(--gold)">Portfolio Review · March 2026</div>
+<h1 class="animate d1">LNJ Foxwoods</h1>
+<div class="rule animate d2"></div>
+<p class="subtitle animate d3">A review of current thoroughbred holdings, the strategic plan for 2026, and financial overview across operations in the United States, Europe, and Australia.</p>
+<div class="metrics animate d4" style="max-width:620px;margin-top:36px">
+<div class="metric"><div class="label">Horses owned</div><div class="value accent">185</div><div class="change">141 LNJ-billed</div></div>
+<div class="metric"><div class="label">Year-end target</div><div class="value">137</div><div class="change">109 LNJ-billed</div></div>
+<div class="metric"><div class="label">Sale prospects 2026</div><div class="value">61</div></div>
+<div class="metric"><div class="label">Est. sale value (LNJ)</div><div class="value accent">$8.7M</div></div>
+</div>
+<div class="animate d5" style="margin-top:40px;display:flex;align-items:center;gap:10px;color:var(--text3);font-size:12px">
+<span>Swipe, tap arrows, or use arrow keys to navigate</span>
+<span style="color:var(--gold)">→</span>
+</div>
+</div>
+</div>
+
+<!-- SLIDE 1: GLOBAL VENN -->
+<div class="slide" data-label="Global Portfolio">
+<h3 class="animate">Section 1</h3>
+<h2 class="animate d1">Global Horse Portfolio</h2>
+<p class="subtitle animate d2" style="margin-bottom:4px">185 horses across 3 regions · 141 LNJ-billed · March 2026</p>
+<div style="margin-top:6px;margin-bottom:2px;font-size:12px;color:var(--text3);line-height:1.6" class="animate d2">
+185 individual horses in which LNJ holds an interest — LNJ currently pays bills on <strong style="color:var(--text)">141</strong>, reflecting ownership-weighted billing responsibility across all partnerships. By year-end, the target of 137 horses corresponds to approximately <strong style="color:var(--text)">109</strong> on which LNJ pays bills directly.
+</div>
+<div class="divider animate d2"></div>
+
+<div class="two-col animate d3">
+<div class="venn-container">
+<div class="venn-circle venn-usa">
+<div class="venn-label">United States</div>
+<div class="venn-count">121 horses</div>
+<div class="venn-sub">34 broodmares · 29 racehorses<br>25 yearlings · 20 2YOs<br>13 foals</div>
+</div>
+<div class="venn-circle venn-eur">
+<div class="venn-label">Europe</div>
+<div class="venn-count">56 horses</div>
+<div class="venn-sub">18 broodmares · 8 racehorses<br>16 2YOs · 10 yearlings<br>4 foals</div>
+</div>
+<div class="venn-circle venn-aus">
+<div class="venn-label">Australia</div>
+<div class="venn-count">8 horses</div>
+<div class="venn-sub">3 broodmares<br>2 yearlings · 2 foals<br>1 racehorse</div>
+</div>
+</div>
+
+<!-- AUSTRALIA CALLOUT -->
+<div>
+<div style="border:1px solid var(--amber-border);border-radius:12px;overflow:hidden">
+<div style="background:var(--amber-soft);padding:14px 18px;border-bottom:1px solid var(--amber-border);display:flex;align-items:center;justify-content:space-between">
+<div>
+<div style="font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--amber)">Australia · Wind-down</div>
+<div style="font-size:13px;color:var(--text);margin-top:3px;font-weight:500">Closing Australian operations</div>
+</div>
+<span style="font-size:11px;padding:3px 10px;border-radius:8px;background:rgba(196,154,60,0.15);color:var(--amber);font-weight:500">8 horses</span>
+</div>
+<div style="padding:14px 18px 6px;background:var(--bg)">
+<div style="font-size:12px;color:var(--text2);line-height:1.6;margin-bottom:12px">
+LNJ will be dissolving its Australian entity and exiting all operations. All 8 horses are targeted for sale or dispersal by end of 2026. No new acquisitions will be made.
+</div>
+<table style="width:100%;border-collapse:collapse;font-size:12px">
+<thead>
+<tr style="border-bottom:1px solid var(--border)">
+<th style="text-align:left;padding:5px 6px;font-size:10px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text3)">Horse</th>
+<th style="text-align:left;padding:5px 6px;font-size:10px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text3)">Type</th>
+<th style="text-align:right;padding:5px 6px;font-size:10px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text3)">Own %</th>
+<th style="text-align:right;padding:5px 6px;font-size:10px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text3)">Target</th>
+</tr>
+</thead>
+<tbody>
+<tr style="border-bottom:1px solid var(--border2)">
+<td style="padding:6px 6px;color:var(--accent2);font-weight:500">Mantra of Life</td>
+<td style="padding:6px 6px;color:var(--text3)">Broodmare</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">100%</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">Jun 2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--border2)">
+<td style="padding:6px 6px;color:var(--accent2);font-weight:500">Killer Instinct</td>
+<td style="padding:6px 6px;color:var(--text3)">Broodmare</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">100%</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">Jun 2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--border2)">
+<td style="padding:6px 6px;color:var(--accent2);font-weight:500">Upfront</td>
+<td style="padding:6px 6px;color:var(--text3)">Broodmare</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">50%</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">Jun 2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--border2)">
+<td style="padding:6px 6px;color:var(--accent2);font-weight:500">Lilac</td>
+<td style="padding:6px 6px;color:var(--text3)">Racehorse</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">20%</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">Jun 2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--border2)">
+<td style="padding:6px 6px;color:var(--accent2);font-weight:500">Killer Instinct 24</td>
+<td style="padding:6px 6px;color:var(--text3)">Yearling</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">50%</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">Oct 2026</td>
+</tr>
+<tr style="border-bottom:1px solid var(--border2)">
+<td style="padding:6px 6px;color:var(--accent2);font-weight:500">Mantra of Life 24</td>
+<td style="padding:6px 6px;color:var(--text3)">Yearling</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">50%</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">TBD</td>
+</tr>
+<tr style="border-bottom:1px solid var(--border2)">
+<td style="padding:6px 6px;color:var(--accent2);font-weight:500">Killer Instinct 25</td>
+<td style="padding:6px 6px;color:var(--text3)">Foal</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">25%</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">Jun 2026</td>
+</tr>
+<tr>
+<td style="padding:6px 6px;color:var(--accent2);font-weight:500">Upfront 25</td>
+<td style="padding:6px 6px;color:var(--text3)">Foal</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">25%</td>
+<td style="padding:6px 6px;text-align:right;color:var(--text3)">2027</td>
+</tr>
+</tbody>
+</table>
+<div style="font-size:11px;color:var(--text3);padding:8px 6px 8px;border-top:1px solid var(--border2);margin-top:4px">All exits targeted by end of 2026, with the exception of Upfront 25 who will go to a yearling sale in 2027</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="summary-bar animate d4">
+<div class="cell"><div class="val">185</div><div class="lbl">Current</div><div style="font-size:10px;color:var(--text3);margin-top:2px">141 LNJ-billed</div></div>
+<div class="cell"><div class="val">137</div><div class="lbl">Year-end target</div><div style="font-size:10px;color:var(--text3);margin-top:2px">109 LNJ-billed</div></div>
+<div class="cell"><div class="val">61</div><div class="lbl">Sale prospects 2026</div></div>
+<div class="cell"><div class="val">$8.7M</div><div class="lbl">Sale value (LNJ)</div></div>
+</div>
+</div>
+
+<!-- SLIDE 2: LIFECYCLE -->
+<div class="slide" data-label="Lifecycle">
+<h3 class="animate">Section 2</h3>
+<h2 class="animate d1">Portfolio Composition</h2>
+<p class="subtitle animate d2">185 horses · 141 LNJ-billed · Net reduction of <strong>48 horses</strong> targeted by year-end through sales and retirements.</p>
+<div class="divider animate d2"></div>
+
+<!-- CURRENT -->
+<div class="animate d3">
+<div style="font-size:11px;font-weight:600;letter-spacing:0.09em;text-transform:uppercase;color:var(--text3);margin-bottom:14px">March 2026 — 185 horses · 141 LNJ-billed</div>
+<div class="pipeline" style="justify-content:flex-start;gap:0;margin:0 0 4px">
+<div class="pipe-stage">
+<div class="pipe-circle" style="width:135px;height:135px;background:var(--purple-soft);border-color:var(--purple-border)">
+<div class="count" style="color:var(--purple);font-size:34px">55</div>
+<div class="type" style="color:var(--purple)">Broodmares</div>
+<div style="font-size:10px;color:var(--purple);opacity:0.7;margin-top:3px">42.1 billed</div>
+</div>
+</div>
+<div class="pipe-arrow">→</div>
+<div class="pipe-stage">
+<div class="pipe-circle" style="width:105px;height:105px;background:var(--teal-soft);border-color:var(--teal-border)">
+<div class="count" style="color:var(--teal);font-size:30px">19</div>
+<div class="type" style="color:var(--teal)">Foals</div>
+<div style="font-size:10px;color:var(--teal);opacity:0.7;margin-top:3px">14.8 billed</div>
+</div>
+</div>
+<div class="pipe-arrow">→</div>
+<div class="pipe-stage">
+<div class="pipe-circle" style="width:120px;height:120px;background:var(--amber-soft);border-color:var(--amber-border)">
+<div class="count" style="color:var(--amber);font-size:34px">37</div>
+<div class="type" style="color:var(--amber)">Yearlings</div>
+<div style="font-size:10px;color:var(--amber);opacity:0.7;margin-top:3px">28.0 billed</div>
+</div>
+</div>
+<div class="pipe-arrow">→</div>
+<div class="pipe-stage">
+<div class="pipe-circle" style="width:120px;height:120px;background:var(--blue-soft);border-color:var(--blue-border)">
+<div class="count" style="color:var(--blue);font-size:34px">36</div>
+<div class="type" style="color:var(--blue)">2YOs</div>
+<div style="font-size:10px;color:var(--blue);opacity:0.7;margin-top:3px">28.1 billed</div>
+</div>
+</div>
+<div class="pipe-arrow">→</div>
+<div class="pipe-stage">
+<div class="pipe-circle" style="width:120px;height:120px;background:rgba(166,138,58,0.08);border-color:rgba(166,138,58,0.3)">
+<div class="count" style="color:var(--accent);font-size:34px">38</div>
+<div class="type" style="color:var(--accent)">Racehorses</div>
+<div style="font-size:10px;color:var(--accent);opacity:0.7;margin-top:3px">27.7 billed</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- DIVIDER -->
+<div style="display:flex;align-items:center;gap:12px;margin:20px 0 16px" class="animate d4">
+<div style="flex:1;height:1px;background:var(--border2)"></div>
+<div style="font-size:11px;color:var(--text3);letter-spacing:0.06em;text-transform:uppercase">Year-end target — 137 horses · 109 LNJ-billed</div>
+<div style="flex:1;height:1px;background:var(--border2)"></div>
+</div>
+
+<!-- YEAR-END -->
+<div class="animate d5">
+<div class="pipeline" style="justify-content:flex-start;gap:0;margin:0 0 4px">
+<div class="pipe-stage">
+<div class="pipe-circle" style="width:110px;height:110px;background:var(--purple-soft);border-color:var(--purple-border)">
+<div class="count" style="color:var(--purple);font-size:32px">35</div>
+<div class="type" style="color:var(--purple)">Broodmares</div>
+<div style="font-size:10px;color:var(--purple);opacity:0.7;margin-top:3px">27.1 billed</div>
+</div>
+</div>
+<div class="pipe-arrow">→</div>
+<div class="pipe-stage">
+<div class="pipe-circle" style="width:105px;height:105px;background:var(--teal-soft);border-color:var(--teal-border)">
+<div class="count" style="color:var(--teal);font-size:30px">30</div>
+<div class="type" style="color:var(--teal)">Foals</div>
+<div style="font-size:10px;color:var(--teal);opacity:0.7;margin-top:3px">24.0 billed</div>
+</div>
+</div>
+<div class="pipe-arrow">→</div>
+<div class="pipe-stage">
+<div class="pipe-circle" style="width:80px;height:80px;background:var(--amber-soft);border-color:var(--amber-border)">
+<div class="count" style="color:var(--amber);font-size:22px">12</div>
+<div class="type" style="color:var(--amber)">Yearlings</div>
+<div style="font-size:10px;color:var(--amber);opacity:0.7;margin-top:3px">11.7 billed</div>
+</div>
+</div>
+<div class="pipe-arrow">→</div>
+<div class="pipe-stage">
+<div class="pipe-circle" style="width:120px;height:120px;background:var(--blue-soft);border-color:var(--blue-border)">
+<div class="count" style="color:var(--blue);font-size:34px">36</div>
+<div class="type" style="color:var(--blue)">2YOs</div>
+<div style="font-size:10px;color:var(--blue);opacity:0.7;margin-top:3px">28.1 billed</div>
+</div>
+</div>
+<div class="pipe-arrow">→</div>
+<div class="pipe-stage">
+<div class="pipe-circle" style="width:100px;height:100px;background:rgba(166,138,58,0.08);border-color:rgba(166,138,58,0.3)">
+<div class="count" style="color:var(--accent);font-size:30px">24</div>
+<div class="type" style="color:var(--accent)">Racehorses</div>
+<div style="font-size:10px;color:var(--accent);opacity:0.7;margin-top:3px">18.3 billed</div>
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="metrics animate d5" style="max-width:480px;margin-top:24px">
+<div class="metric"><div class="label">March 2026</div><div class="value">185</div><div class="change">141 LNJ-billed</div></div>
+<div class="metric"><div class="label">December 2026</div><div class="value accent">137</div><div class="change">109 LNJ-billed</div></div>
+</div>
+</div>
+
+<!-- SLIDE 3: STRATEGY -->
+<div class="slide" data-label="Strategy">
+<h3 class="animate">Section 3</h3>
+<h2 class="animate d1">2026 Strategic Plan</h2>
+<p class="subtitle animate d2">Every horse categorized by action — keep, sell, utility, or pending decision. Click any category to expand.</p>
+<div class="divider animate d2"></div>
+
+<div id="stratContainer" class="animate d3"></div>
+
+<div class="animate d4" style="margin-top:16px">
+<div class="prop-bar">
+<div class="prop-segment" style="width:7.6%;background:var(--purple)"></div>
+<div class="prop-segment" style="width:42.2%;background:var(--coral)"></div>
+<div class="prop-segment" style="width:14.1%;background:var(--green)"></div>
+<div class="prop-segment" style="width:34.6%;background:var(--bg4)"></div>
+</div>
+<div class="prop-legend">
+<span>Keep 8%</span>
+<span>Sell/Retire 42%</span>
+<span>Utility 14%</span>
+<span>TBD 35%</span>
+</div>
+</div>
+</div>
+
+<!-- SLIDE 4: YEARLINGS TO RACE -->
+<div class="slide" data-label="Yearlings to Put in Training">
+<h3 class="animate">Section 4</h3>
+<h2 class="animate d1">Yearlings to Put in Training</h2>
+<p class="subtitle animate d2">9 yearlings from the 2025 crop to be retained for racing — all fillies. 3 possible yearlings to be aiming at 2YO Sales in spring 2027.</p>
+<div class="divider animate d2"></div>
+
+<div class="two-col animate d3">
+<div>
+<div style="font-size:11px;font-weight:600;letter-spacing:0.09em;text-transform:uppercase;color:var(--navy);margin-bottom:14px">United States · 7 fillies</div>
+<table class="data-table">
+<thead><tr>
+<th>Horse</th>
+<th>Pedigree</th>
+<th>Location</th>
+</tr></thead>
+<tbody>
+<tr><td class="highlight">Anonymity 25</td><td style="color:var(--text2)">Olympiad — Anonymity, by Tapit</td><td style="color:var(--text3)">Gainesway</td></tr>
+<tr><td class="highlight">Aspen 25</td><td style="color:var(--text2)">Army Mule — Aspen, by Medaglia d'Oro</td><td style="color:var(--text3)">Gainesway</td></tr>
+<tr><td class="highlight">Astute 25</td><td style="color:var(--text2)">Into Mischief — Astute, by Speightstown</td><td style="color:var(--text3)">Ashview</td></tr>
+<tr><td class="highlight">Covfefe 25</td><td style="color:var(--text2)">Olympiad — Covfefe, by Into Mischief</td><td style="color:var(--text3)">Gainesway</td></tr>
+<tr><td class="highlight">Dogtag 25</td><td style="color:var(--text2)">Not This Time — Dogtag, by War Front</td><td style="color:var(--text3)">Gainesway</td></tr>
+<tr><td class="highlight">Rose' to Blame 25 <span style="color:var(--text3);font-size:10px;font-weight:400">65%</span></td><td style="color:var(--text2)">Olympiad — Rose' to Blame, by Blame</td><td style="color:var(--text3)">Gainesway</td></tr>
+<tr><td class="highlight">State of Mind 25</td><td style="color:var(--text2)">Bolt d'Oro — State of Mind, by Kitten's Joy</td><td style="color:var(--text3)">Gainesway</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<div style="font-size:11px;font-weight:600;letter-spacing:0.09em;text-transform:uppercase;color:var(--gold);margin-bottom:14px">Europe · 2 fillies</div>
+<table class="data-table">
+<thead><tr>
+<th>Horse</th>
+<th>Pedigree</th>
+<th>Location</th>
+</tr></thead>
+<tbody>
+<tr><td class="highlight">Everlasting 25</td><td style="color:var(--text2)">Mehmas — Everlasting, by Oscar Performance</td><td style="color:var(--text3)">Monceaux</td></tr>
+<tr><td class="highlight">Golden 25</td><td style="color:var(--text2)">Siyouni — Golden, by Tapit</td><td style="color:var(--text3)">Monceaux</td></tr>
+</tbody>
+</table>
+
+<div style="margin-top:24px;padding:16px 18px;background:var(--navy-soft);border:1px solid var(--border2);border-radius:10px">
+<div style="font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--navy);margin-bottom:10px">United States — Possible 2YO Sale</div>
+<table class="data-table" style="background:transparent">
+<thead><tr>
+<th>Horse</th>
+<th>Sex</th>
+<th>Pedigree</th>
+</tr></thead>
+<tbody>
+<tr>
+<td class="highlight">Dreamologist 25</td>
+<td style="color:var(--text3)">Filly</td>
+<td style="color:var(--text2)">Olympiad — Dreamologist, by Tapit</td>
+</tr>
+<tr>
+<td class="highlight">Streep 25 <span style="color:var(--amber);font-size:10px;font-weight:400">2YO Sale / Europe</span></td>
+<td style="color:var(--text3)">Colt</td>
+<td style="color:var(--text2)">Olympiad — Streep, by No Nay Never</td>
+</tr>
+<tr>
+<td class="highlight">Vast 25</td>
+<td style="color:var(--text3)">Filly</td>
+<td style="color:var(--text2)">Army Mule — Vast, by Lea</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+
+<!-- SLIDE 5: SALES -->
+<div class="slide" data-label="Sales">
+<h3 class="animate">Section 5</h3>
+<h2 class="animate d1">Sale Prospects — 2026</h2>
+<p class="subtitle animate d2">Sale prospects for 2026 — 61 horses identified.</p>
+<div class="divider animate d2"></div>
+
+<div class="metrics animate d3" style="max-width:480px">
+<div class="metric"><div class="label">Total prospects</div><div class="value accent">61</div></div>
+<div class="metric"><div class="label">Gross value</div><div class="value">$11.4M</div></div>
+<div class="metric"><div class="label">LNJ share value</div><div class="value accent">$8.7M</div></div>
+</div>
+
+<div id="saleCategoriesContainer" class="animate d4"></div>
+</div>
+
+<!-- SLIDE 6: INSURANCE -->
+<div class="slide" data-label="Insurance">
+<h3 class="animate">Section 6</h3>
+<h2 class="animate d1">Insurance Optimization</h2>
+<p class="subtitle animate d2">Planned coverage reductions for 14 horses, saving $5.4M in insured value.</p>
+<div class="divider animate d2"></div>
+
+<div class="metrics animate d3" style="max-width:480px">
+<div class="metric"><div class="label">Current insured</div><div class="value">$35.8M</div></div>
+<div class="metric"><div class="label">Projected</div><div class="value accent">$30.4M</div></div>
+<div class="metric"><div class="label">Reduction</div><div class="value" style="color:var(--green)">−$5.4M</div></div>
+</div>
+<div class="animate d3" style="margin-top:10px;font-size:12px;color:var(--text3);line-height:1.5;max-width:600px">
+Note: We expect to add $1.1 million of insured value in 2026 foals that are not yet born.
+</div>
+
+<div class="expand-section open animate d4" id="insDetail">
+<div class="expand-header" onclick="toggleExpand('insDetail')">
+<h4>All Insurance Changes</h4>
+<div style="display:flex;align-items:center;gap:10px">
+<div class="expand-meta"><span class="tag" style="background:var(--green-soft);color:var(--green)">14 horses adjusted</span></div>
+<span class="expand-chevron">▾</span>
+</div>
+</div>
+<div class="expand-body"><div class="expand-content">
+<table class="data-table">
+<thead><tr><th>Horse</th><th>Type</th><th style="text-align:right">Current (3/4)</th><th style="text-align:right">Projected (12/30)</th><th style="text-align:right">Change</th></tr></thead>
+<tbody>
+<tr><td class="highlight">Covfefe 25</td><td>Yearling</td><td class="mono" style="text-align:right">$1,000,000</td><td class="mono" style="text-align:right">$300,000</td><td class="mono" style="text-align:right;color:var(--green)">−$700,000</td></tr>
+<tr><td class="highlight">Stellar</td><td>Racehorse</td><td class="mono" style="text-align:right">$850,000</td><td class="mono" style="text-align:right">$250,000</td><td class="mono" style="text-align:right;color:var(--green)">−$600,000</td></tr>
+<tr><td class="highlight">Dreamologist</td><td>Broodmare</td><td class="mono" style="text-align:right">$750,000</td><td class="mono" style="text-align:right">$250,000</td><td class="mono" style="text-align:right;color:var(--green)">−$500,000</td></tr>
+<tr><td class="highlight">Luck 24</td><td>2YO</td><td class="mono" style="text-align:right">$1,000,000</td><td class="mono" style="text-align:right">$500,000</td><td class="mono" style="text-align:right;color:var(--green)">−$500,000</td></tr>
+<tr><td class="highlight">Rothko</td><td>Racehorse</td><td class="mono" style="text-align:right">$750,000</td><td class="mono" style="text-align:right">$250,000</td><td class="mono" style="text-align:right;color:var(--green)">−$500,000</td></tr>
+<tr><td class="highlight">Tux</td><td>Racehorse</td><td class="mono" style="text-align:right">$500,000</td><td class="mono" style="text-align:right">$0</td><td class="mono" style="text-align:right;color:var(--green)">−$500,000</td></tr>
+<tr><td class="highlight">Golden</td><td>Broodmare</td><td class="mono" style="text-align:right">$750,000</td><td class="mono" style="text-align:right">$400,000</td><td class="mono" style="text-align:right;color:var(--green)">−$350,000</td></tr>
+<tr><td class="highlight">Shahbanu</td><td>Broodmare</td><td class="mono" style="text-align:right">$575,000</td><td class="mono" style="text-align:right">$250,000</td><td class="mono" style="text-align:right;color:var(--green)">−$325,000</td></tr>
+<tr><td class="highlight">Luck</td><td>Broodmare</td><td class="mono" style="text-align:right">$1,000,000</td><td class="mono" style="text-align:right">$750,000</td><td class="mono" style="text-align:right;color:var(--green)">−$250,000</td></tr>
+<tr><td class="highlight">Scotland</td><td>Racehorse</td><td class="mono" style="text-align:right">$250,000</td><td class="mono" style="text-align:right">$0</td><td class="mono" style="text-align:right;color:var(--green)">−$250,000</td></tr>
+<tr><td class="highlight">Marchon</td><td>Racehorse</td><td class="mono" style="text-align:right">$500,000</td><td class="mono" style="text-align:right">$250,000</td><td class="mono" style="text-align:right;color:var(--green)">−$250,000</td></tr>
+<tr><td class="highlight">Golden Attitude</td><td>Broodmare</td><td class="mono" style="text-align:right">$200,000</td><td class="mono" style="text-align:right">$0</td><td class="mono" style="text-align:right;color:var(--green)">−$200,000</td></tr>
+<tr><td class="highlight">Isiyou</td><td>2YO</td><td class="mono" style="text-align:right">$500,000</td><td class="mono" style="text-align:right">$300,000</td><td class="mono" style="text-align:right;color:var(--green)">−$200,000</td></tr>
+<tr><td class="highlight">Stunner</td><td>Racehorse</td><td class="mono" style="text-align:right">$500,000</td><td class="mono" style="text-align:right">$300,000</td><td class="mono" style="text-align:right;color:var(--green)">−$200,000</td></tr>
+</tbody>
+</table>
+</div></div>
+</div>
+</div>
+
+</div>
+
+<script>
+const slides=document.querySelectorAll('.slide'),dotsContainer=document.getElementById('navDots'),slideLabel=document.getElementById('slideLabel');
+let currentSlide=0;
+slides.forEach((_,i)=>{const d=document.createElement('div');d.className='nav-dot'+(i===0?' active':'');d.onclick=()=>goToSlide(i);dotsContainer.appendChild(d)});
+
+function goToSlide(n){
+if(n<0||n>=slides.length||n===currentSlide)return;
+slides[currentSlide].classList.remove('active');
+currentSlide=n;
+slides[n].querySelectorAll('.animate').forEach(el=>{el.style.animation='none';void el.offsetWidth;el.style.animation=''});
+slides[n].classList.add('active');
+slides[n].scrollTop=0;
+document.querySelectorAll('.nav-dot').forEach((d,i)=>d.classList.toggle('active',i===n));
+slideLabel.textContent=slides[n].dataset.label;
+}
+function nextSlide(){goToSlide(currentSlide+1)}
+function prevSlide(){goToSlide(currentSlide-1)}
+document.addEventListener('keydown',e=>{
+if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();nextSlide()}
+if(e.key==='ArrowLeft'){e.preventDefault();prevSlide()}
+});
+
+let touchStartX=0,touchStartY=0;
+document.addEventListener('touchstart',e=>{touchStartX=e.changedTouches[0].screenX;touchStartY=e.changedTouches[0].screenY},{passive:true});
+document.addEventListener('touchend',e=>{
+const dx=e.changedTouches[0].screenX-touchStartX;
+const dy=e.changedTouches[0].screenY-touchStartY;
+if(Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>60){
+if(dx<0)nextSlide();else prevSlide();
+}
+},{passive:true});
+
+function toggleExpand(id){document.getElementById(id).classList.toggle('open')}
+
+const saleData=[
+{n:"Hemmerle 25",s:"Filly",p:"Into Mischief - Hemmerle, by Tapit",t:"yearling",r:"USA",d:"Saratoga 2026",l:"Atlas Farm",o:1,v:1000000,lv:1000000},
+{n:"Fancy Dress Party 25",s:"Colt",p:"Good Magic - Fancy Dress Party, by Munnings",t:"yearling",r:"USA",d:"Saratoga / Sep 2026",l:"Gainesway",o:1,v:750000,lv:750000},
+{n:"Golden Box 25",s:"Colt",p:"Too Darn Hot - Golden Box, by Kitten's Joy",t:"yearling",r:"Europe",d:"Oct 2026",l:"Monceaux",o:1,v:500000,lv:500000},
+{n:"Take Charge Tressa 25",s:"Colt",p:"Tapit - Take Charge Tressa, by War Front",t:"yearling",r:"USA",d:"Sep / Oct 2026",l:"Gainesway",o:1,v:350000,lv:350000},
+{n:"Aviatress 25",s:"Colt",p:"Wootton Bassett - Aviatress, by Shamardal",t:"yearling",r:"Europe",d:"Oct 2026",l:"Monceaux",o:0.5,v:500000,lv:250000},
+{n:"Golden Attitude 25",s:"Colt",p:"Night of Thunder - Golden Attitude, by Redoute's Choice",t:"yearling",r:"Europe",d:"Oct 2026",l:"Haras du Thenney",o:1,v:250000,lv:250000},
+{n:"Mathematicienne 25",s:"Colt",p:"Lope de Vega - Mathematicienne, by Galileo",t:"yearling",r:"Europe",d:"Oct 2026",l:"Monceaux",o:0.5,v:500000,lv:250000},
+{n:"Popular Vote 25",s:"Colt",p:"Good Magic - Popular Vote, by Constitution",t:"yearling",r:"USA",d:"Sep 2026",l:"Runnymede",o:0.5,v:300000,lv:150000},
+{n:"City of Paris 25",s:"Filly",p:"City of Light - City of Paris, by Candy Ride",t:"yearling",r:"USA",d:"Sep 2026",l:"Ashview",o:1,v:150000,lv:150000},
+{n:"Boardroom 25",s:"Filly",p:"Not This Time - Boardroom, by Commissioner",t:"yearling",r:"USA",d:"Private / Sep",l:"Gainesway",o:0.5,v:250000,lv:125000},
+{n:"Gifted 25",s:"Colt",p:"Mage - Gifted, by Tapit",t:"yearling",r:"USA",d:"Saratoga / Sep 2026",l:"Runnymede",o:0.5,v:200000,lv:100000},
+{n:"Fiji Moon 25",s:"Colt",p:"Gunite - Fiji Moon, by Indian Charlie",t:"yearling",r:"USA",d:"Sep 2026",l:"Ashview",o:1,v:100000,lv:100000},
+{n:"Decade 25",s:"Colt",p:"Oscar Performance - Decade, by California Chrome",t:"yearling",r:"USA",d:"Sep 2026",l:"Gainesway",o:0.5,v:150000,lv:75000},
+{n:"Tapwater 25",s:"Colt",p:"Olympiad - Tapwater, by Tapit",t:"yearling",r:"USA",d:"Sep 2026",l:"Atlas Farm",o:1,v:75000,lv:75000},
+{n:"With Honors 25",s:"Colt",p:"Mehmas - With Honors, by War Front",t:"yearling",r:"Europe",d:"Oct 2026",l:"Haras du Thenney",o:1,v:75000,lv:75000},
+{n:"Sea Dreamer 25",s:"Filly",p:"Olympiad - Sea Dreamer, by Into Mischief",t:"yearling",r:"USA",d:"Sep 2026",l:"Gainesway",o:0.75,v:75000,lv:56250},
+{n:"Pitch 25",s:"Colt",p:"Havana Grey - Pitch, by Siyouni",t:"yearling",r:"Europe",d:"Oct 2026",l:"Monceaux",o:0.25,v:200000,lv:50000},
+{n:"Dime 25",s:"Colt",p:"Olympiad - Dime, by Curlin",t:"yearling",r:"USA",d:"Sep 2026",l:"Runnymede",o:0.5,v:75000,lv:37500},
+{n:"La Chancla 25",s:"Colt",p:"Olympiad - La Chancla, by Uncle Mo",t:"yearling",r:"USA",d:"Oct 2026",l:"Runnymede",o:0.5,v:75000,lv:37500},
+{n:"Outfoxed 25",s:"Colt",p:"Olympiad - Outfoxed, by Valiant Minister",t:"yearling",r:"USA",d:"Sep 2026",l:"Gainesway",o:0.5,v:75000,lv:37500},
+{n:"Portrait 25",s:"Filly",p:"Mage - Portrait, by Tapizar",t:"yearling",r:"USA",d:"Sep 2026",l:"Gainesway",o:0.5,v:75000,lv:37500},
+{n:"Danceforthecause 25",s:"Colt",p:"Olympiad - Danceforthecause, by Thunder Gulch",t:"yearling",r:"USA",d:"Sep / Oct",l:"Gainesway",o:0.33,v:50000,lv:16500},
+{n:"Summer School 25",s:"Filly",p:"Olympiad - Summer School, by Into Mischief",t:"yearling",r:"USA",d:"March Digital",l:"Atlas Farm",o:1,v:10000,lv:10000},
+{n:"Killer Instinct 24",s:"Colt",p:"Castelvecchio - Killer Instinct, by Animal Kingdom",t:"yearling",r:"Australia",d:"Oct 2026",l:"Arrowfield",o:0.5,v:0,lv:0},
+{n:"Mantra of Life 24",s:"Filly",p:"Maurice - Mantra of Life, by Dubawi",t:"yearling",r:"Australia",d:"TBD",l:"Arrowfield",o:0.5,v:0,lv:0},
+{n:"Elm Drive",s:"Mare",p:"Mohaymen - Lets Dance Charlie, by Indian Charlie",t:"broodmare",r:"USA",d:"Nov 2026",l:"Airdrie",o:1,v:600000,lv:600000},
+{n:"Take Charge Tressa",s:"Mare",p:"War Front - Charming, by Seeking the Gold",t:"broodmare",r:"USA",d:"Nov 2026",l:"Gainesway",o:1,v:600000,lv:600000},
+{n:"Botanical",s:"Mare",p:"Medaglia d'Oro - Daisy, by Blame",t:"broodmare",r:"USA",d:"Nov 2026",l:"Clearsky",o:0.5,v:750000,lv:375000},
+{n:"Hibiscus",s:"Mare",p:"Constitution - Fiji Moon, by Indian Charlie",t:"broodmare",r:"USA",d:"Nov 2026",l:"Atlas Farm",o:1,v:200000,lv:200000},
+{n:"Wonder Ride",s:"Mare",p:"Gun Runner - Wonderment, by Cosmonaut",t:"broodmare",r:"USA",d:"Nov 2026",l:"Gainesway",o:0.5,v:350000,lv:175000},
+{n:"Naughty by Nature",s:"Mare",p:"Into Mischief - Moonshine Memories, by Malibu Moon",t:"broodmare",r:"USA",d:"Nov 2026",l:"Ashview",o:0.5,v:300000,lv:150000},
+{n:"Mantra of Life",s:"Mare",p:"Dubawi - Loving Kindness, by Seattle Slew",t:"broodmare",r:"Australia",d:"Jun 2026",l:"Arrowfield",o:1,v:100000,lv:100000},
+{n:"Golden Attitude",s:"Mare",p:"Redoute's Choice - Gold Round, by Caerleon",t:"broodmare",r:"Europe",d:"Dec 2026",l:"Haras du Thenney",o:1,v:75000,lv:75000},
+{n:"Mixologist",s:"Mare",p:"Frosted - Masquerade, by Silent Name",t:"broodmare",r:"USA",d:"Nov 2026",l:"Runnymede",o:1,v:50000,lv:50000},
+{n:"With Honors",s:"Mare",p:"War Front - All Her Class, by Street Cry",t:"broodmare",r:"Europe",d:"Dec 2026",l:"Taroka Stud",o:1,v:50000,lv:50000},
+{n:"Way to Go",s:"Mare",p:"Nyquist - Smiling Causeway, by Giant's Causeway",t:"broodmare",r:"USA",d:"Nov 2026",l:"Runnymede",o:0.5,v:75000,lv:37500},
+{n:"Wonka",s:"Mare",p:"Twirling Candy - Monarchia, by Arch",t:"broodmare",r:"USA",d:"Nov 2026",l:"Runnymede",o:1,v:20000,lv:20000},
+{n:"Polished",s:"Mare",p:"Kitten's Joy - Diamond Necklace, by Unbridled's Song",t:"broodmare",r:"Europe",d:"Dec 2026",l:"Haras du Thenney",o:1,v:20000,lv:20000},
+{n:"Portrait",s:"Mare",p:"Tapizar - My Bellamy, by Bellamy Road",t:"broodmare",r:"USA",d:"Nov 2026",l:"Gainesway",o:0.5,v:35000,lv:17500},
+{n:"Meadowood",s:"Mare",p:"Straight Fire - Welcome Guest, by Unbridled's Song",t:"broodmare",r:"USA",d:"July Digital",l:"Runnymede",o:1,v:10000,lv:10000},
+{n:"Killer Instinct",s:"Mare",p:"Animal Kingdom - Sammy's Girl, by More Than Ready",t:"broodmare",r:"Australia",d:"Jun 2026",l:"Arrowfield",o:1,v:10000,lv:10000},
+{n:"Upfront",s:"Mare",p:"War Front - Up, by Galileo",t:"broodmare",r:"Australia",d:"Jun 2026",l:"Yarraman",o:0.5,v:10000,lv:5000},
+{n:"Serendipity",s:"Filly",p:"Street Sense - Cafe Belle, by Medaglia d'Oro",t:"racehorse",r:"USA",d:"Nov 2026",l:"WinStar",o:0.5,v:300000,lv:150000},
+{n:"Sunshine Daydream",s:"Filly",p:"Medaglia d'Oro - Stoweshoe, by Flatter",t:"racehorse",r:"USA",d:"Mar 2026",l:"Fair Grounds",o:0.5,v:125000,lv:62500},
+{n:"Stellar",s:"Filly",p:"Sea the Stars - La Vie, by Shalaa",t:"racehorse",r:"Europe",d:"Dec 2026",l:"Newmarket",o:1,v:100000,lv:100000},
+{n:"Lilac",s:"Filly",p:"Justify - Paulownia, by Fastnet Rock",t:"racehorse",r:"Australia",d:"Jun 2026",l:"Australia",o:0.2,v:300000,lv:60000},
+{n:"Starwood",s:"Filly",p:"Quality Road - Constellation, by Bellamy Road",t:"racehorse",r:"USA",d:"Nov 2026",l:"Fair Grounds",o:1,v:50000,lv:50000},
+{n:"Spirited",s:"Filly",p:"Arrogate - Do the Dance, by Discreet Cat",t:"racehorse",r:"USA",d:"Nov 2026",l:"WinStar",o:1,v:50000,lv:50000},
+{n:"Etincelle",s:"Filly",p:"Dubawi - Aviatress, by Shamardal",t:"racehorse",r:"Europe",d:"Dec 2026",l:"Chantilly",o:0.5,v:75000,lv:37500},
+{n:"Handsintheair",s:"Filly",p:"Gun Runner - Starr of Quality, by First Dude",t:"racehorse",r:"USA",d:"Nov 2026",l:"Fair Hill",o:0.75,v:50000,lv:37500},
+{n:"American Pearl",s:"Filly",p:"Gun Runner - Acqua Fresh, by Ecclesiastic",t:"racehorse",r:"USA",d:"Nov 2026",l:"WinStar",o:0.5,v:50000,lv:25000},
+{n:"Ontario",s:"Filly",p:"Ghostzapper - Mexican Hat, by Street Cry",t:"racehorse",r:"USA",d:"Nov 2026",l:"Fair Grounds",o:0.5,v:50000,lv:25000},
+{n:"Tulip",s:"Filly",p:"Flameaway - Dancinginherdreams, by Tapit",t:"racehorse",r:"USA",d:"Nov 2026",l:"Palm Meadows",o:0.5,v:50000,lv:25000},
+{n:"Wiretapped",s:"Filly",p:"Gun Runner - Purrfectly Mine, by Mineshaft",t:"racehorse",r:"USA",d:"Nov 2026",l:"Palm Beach Downs",o:0.5,v:50000,lv:25000},
+{n:"Excelled",s:"Mare",p:"Justify - Drop Off, by Candy Ride",t:"broodmare",r:"Europe",d:"Dec 2026",l:"ACF Equine",o:1,v:10000,lv:10000},
+{n:"State of Mind",s:"Mare",p:"Kitten's Joy - Yankee Wildcat, by Forest Wildcat",t:"broodmare",r:"Europe",d:"Dec 2026",l:"Europe",o:1,v:25000,lv:25000},
+{n:"Vivid",s:"Gelding",p:"Lope de Vega - Polished, by Kitten's Joy",t:"_retire",r:"Europe",d:"Jun 2026",l:"Chantilly",o:1,v:0,lv:0},
+{n:"Tux",s:"Colt",p:"Tapit - Fancy Dress Party, by Munnings",t:"_retire",r:"USA",d:"Retired",l:"Payson",o:1,v:0,lv:0},
+{n:"McKinzie",s:"Stallion",p:"",t:"Share",r:"USA",d:"TBD",l:"Gainesway",o:1,v:850000,lv:850000},
+{n:"Army Mule",s:"Stallion",p:"",t:"Share",r:"USA",d:"TBD",l:"Hill N Dale",o:1,v:225000,lv:225000},
+{n:"Killer Instinct 25",s:"Colt",p:"Hitotsu - Killer Instinct, by Animal Kingdom",t:"foal",r:"Australia",d:"Jun 2026",l:"Arrowfield",o:0.25,v:0,lv:0}
+];
+
+const catConfig = [
+{type:'yearling',label:'Yearlings',color:'var(--amber)',soft:'var(--amber-soft)'},
+{type:'broodmare',label:'Broodmares',color:'var(--purple)',soft:'var(--purple-soft)'},
+{type:'racehorse',label:'Racehorses — Fillies and Mares',color:'var(--coral)',soft:'var(--coral-soft)'},
+{type:'Share',label:'Shares',color:'var(--blue)',soft:'var(--blue-soft)'},
+{type:'foal',label:'Foals',color:'var(--teal)',soft:'var(--teal-soft)'},
+{type:'2YO',label:'2YOs',color:'var(--green)',soft:'var(--green-soft)'}
+];
+
+const sortState = {};
+function fmt(v){return v>=1000000?'$'+Math.round(v/100000)/10+'M':v>=1000?'$'+(v/1000)+'K':v>0?'$'+v.toLocaleString():'—'}
+
+const ownPct = {"Sea Dreamer 25":"75%","Portrait 25":"50%","Popular Vote 25":"50%","Outfoxed 25":"50%","La Chancla 25":"50%","Gifted 25":"50%","Dime 25":"50%","Decade 25":"50%","Boardroom 25":"50%","Way to Go":"50%","Portrait":"50%","Naughty by Nature":"50%","Botanical":"50%","Wiretapped":"50%","Tulip":"50%","Sunshine Daydream":"50%","Ontario":"50%","Handsintheair":"75%","American Pearl":"50%","Wonder Ride":"50%","Sneaking Out":"25%","Sea Dreamer":"75%","Popular Vote":"50%","Outfoxed":"50%","La Chancla":"50%","Gifted":"50%","Danceforthecause":"33%","Boardroom":"50%","Becca Taylor":"50%","Outfoxed 26":"50%","Botanical 26":"50%","Becca Taylor 26":"50%","Portrait 26":"50%","Sea Dreamer 26":"50%","Summer Clothes 24":"50%","Special Event 24":"25%","Sneaking Out 24":"75%","Sea Dreamer 24":"75%","Outfoxed 24":"50%","Lonely Road 24":"50%","La Chancla 24":"50%","Kitten's Catch 24":"50%","Hoppa 24":"12.5%","Boardroom 24":"50%","Assured 24":"50%","Valiant":"25%","Stunner":"50%","Sneaky Good":"50%","Silverstein":"33%","Paradise":"50%","Fact":"10%","Vanderbilt":"10%","Serendipity":"50%","Finding Strength":"50%","Rose' to Blame 25":"65%","Danceforthecause 25":"33%","Lilac":"20%","Upfront":"50%","Aviatress 25":"50%","Mathematicienne 25":"50%","Pitch 25":"25%","Etincelle":"50%","Biles":"65%","Pitch":"25%","Shahbanu":"50%","Kokachin 24":"50%","Mrs Gallagher 24":"50%","Seeola 24":"50%","No Trace":"50%","Under Offer 24":"75%","Defining":"50%","Aviatress":"50%","Mathematicienne":"50%","Fujiwhara":"34%","Upfront 25":"25%","Killer Instinct 24":"50%","Mantra of Life 24":"50%","Killer Instinct 25":"25%"};
+
+const saleTags = {};
+
+function horseName(name){
+const pct = ownPct[name];
+const tag = saleTags[name];
+let out = name;
+if(pct) out += ` <span style="color:var(--text3);font-size:10px;font-weight:400">${pct}</span>`;
+if(tag) out += ` <span style="color:var(--amber);font-size:10px;font-weight:400">${tag}</span>`;
+return out;
+}
+
+const damNames = {
+'Aquatic':'Fiji Moon 24','Black Ruby':'Fleet of Gold 24','Flashy':'Hemmerle 24',
+'Jubilation':'Tapit for Free 24','Navy':'Dogtag 24','Expelled':'With Honors 24',
+'Isiyou':'Everlasting 24','Thieve':'Polished 24'
+};
+
+function horseNameWithDam(name){
+const pct = ownPct[name];
+const dam = damNames[name];
+let out = name;
+if(pct) out += ` <span style="color:var(--text3);font-size:10px;font-weight:400">${pct}</span>`;
+if(dam) out += ` <span style="color:var(--text3);font-size:10px;font-weight:400;font-style:italic">(${dam})</span>`;
+return out;
+}
+
+const sexSplit = {
+'USA — 2YOs': {f:13, c:7},'USA — Yearlings': {f:7},'USA — Foals': {c:9, f:4},
+'Europe — 2YOs': {f:12, c:4},'Europe — Yearlings': {f:2},'Europe — Foals': {c:2, f:2}
+};
+
+const stratConfig = [
+{
+id:'keep', label:'Keep', color:'var(--purple)', soft:'var(--purple-soft)', border:'var(--purple-border)',
+count:14, desc:'Core broodmares and elite runners — the foundation of the operation.',
+groups:[
+{region:'USA — Broodmares', horses:['Covfefe','Ellen Jay','Fancy Dress Party','Foxtastic','Hemmerle']},
+{region:'Europe — Broodmares', horses:['Aviatress','Earhart','Golden','Golden Box','Luck']},
+{region:'Racing — to join broodmare band upon retirement', horses:['Coming Attraction','Paradise','Sneaky Good','Stunner']}
+]
+},
+{
+id:'sell', label:'Sell / Retire', color:'var(--coral)', soft:'var(--coral-soft)', border:'var(--coral-border)',
+count:78, desc:'57 sale horses + 2 stallion shares ($8.7M LNJ value) plus 19 colts and geldings targeted for retirement as their careers play out.',
+fromSaleData: true,
+retireHorses:{
+'United States':['Envision','Fact','Gallivant','Keyser Soze','Lit','Luckadoo','Marchon','Mary Goodnight','Rothko','Scotland','Silverstein','Siyouincanada','Finding Strength','Valiant','Vanderbilt','Zeppelin'],
+'Europe':['Defining','Future Fate','Wootz']
+}
+},
+{
+id:'utility', label:'Utility', color:'var(--green)', soft:'var(--green-soft)', border:'var(--green-border)',
+count:26, desc:'Partnership mares and commercial stock, kept for specific objectives like supporting our stallions or bringing in revenue. Will eventually transition into the Keep or Sell category in time.',
+groups:[
+{region:'USA — Utility', horses:['Anonymity','Aspen','Becca Taylor','Boardroom','Dance Club','Danceforthecause','Dreamologist','Fiji Moon','Gifted','Hot Hot Hot','La Chancla','Outfoxed','Popular Vote','Sea Dreamer','Sneaking Out','Tapwater']},
+{region:'Europe — Utility', horses:['Everlasting','Fujiwhara','Mathematicienne','Pitch','Shahbanu','Siyenica']},
+{region:'Europe — Fast & Early', horses:['Biles','Dontlookbackatall','Julias Dream','Sassy Nature']}
+]
+},
+{
+id:'tbd', label:'To Be Determined', color:'var(--text3)', soft:'var(--gray-soft)', border:'var(--border)',
+count:64, desc:'Young stock whose path depends on development.',
+groups:[
+{region:'USA — 2YOs', horses:['Aquatic','Assured 24','Black Ruby','Boardroom 24','Covfefe 24','Dreamologist 24','Fancy Dress Party 24','Flashy','Hoppa 24','Inheritance 24','Jubilation',"Kitten's Catch 24",'La Chancla 24','Lonely Road 24','Navy','Outfoxed 24','Sea Dreamer 24','Sneaking Out 24','Special Event 24','Summer Clothes 24']},
+{region:'USA — Yearlings', note:'to race', horses:['Anonymity 25','Aspen 25','Astute 25','Covfefe 25','Dogtag 25',"Rose' to Blame 25",'State of Mind 25']},
+{region:'USA — Foals', horses:['Aspen 26','Becca Taylor 26','Botanical 26','Dance Club 26','Dreamologist 26','Elm Drive 26','Fancy Dress Party 26','Hot Hot Hot 26','Meadowood 26','Outfoxed 26','Portrait 26','Sea Dreamer 26','Tapwater 26']},
+{region:'Europe — 2YOs', horses:['Affluent 24','Expelled','Golden Attitude 24','Golden Box 24','Isiyou','Jumbotron','Kokachin 24','Luck 24','Mrs Gallagher 24','No Trace','Seeola 24','Show Em','Thieve','Under Offer 24','Vindicate','Woot Woot']},
+{region:'Europe — Yearlings', horses:['Everlasting 25','Golden 25']},
+{region:'Europe — Foals', horses:['Luck 26','Polished 26','Sassy Nature 26','Siyenica 26']}
+]
+}
+];
+
+function buildStratCards(){
+const container = document.getElementById('stratContainer');
+if(!container) return;
+container.innerHTML = '';
+
+stratConfig.forEach(cat => {
+const section = document.createElement('div');
+section.className = 'expand-section';
+section.id = 'strat_'+cat.id;
+section.style.marginBottom = '10px';
+
+let bodyHtml = '';
+
+if(cat.fromSaleData){
+const typeOrder = [
+{key:'yearling', label:'Yearlings', color:'var(--amber)', soft:'var(--amber-soft)'},
+{key:'broodmare', label:'Broodmares', color:'var(--purple)', soft:'var(--purple-soft)'},
+{key:'racehorse', label:'Racehorses — Fillies and Mares', color:'var(--coral)', soft:'var(--coral-soft)'},
+{key:'2YO', label:'2YOs', color:'var(--green)', soft:'var(--green-soft)'},
+{key:'foal', label:'Foals', color:'var(--teal)', soft:'var(--teal-soft)'},
+{key:'Share', label:'Shares', color:'var(--blue)', soft:'var(--blue-soft)'},
+{key:'_retire', label:'Retire — colts and geldings', color:'var(--text3)', soft:'var(--gray-soft)'}
+];
+
+bodyHtml += `<div style="padding:4px 0 12px">
+<table style="width:100%;border-collapse:collapse;font-size:13px;max-width:520px">
+<thead><tr style="border-bottom:1px solid var(--border)">
+<th style="text-align:left;padding:7px 10px;font-size:10px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text3)">Category</th>
+<th style="text-align:right;padding:7px 10px;font-size:10px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text3)"># Horses</th>
+<th style="text-align:right;padding:7px 10px;font-size:10px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text3)">LNJ Value</th>
+</tr></thead><tbody>`;
+
+let grandCount = 0, grandVal = 0;
+typeOrder.forEach(tc => {
+let count, val;
+if(tc.key === '_retire'){
+count = Object.values(cat.retireHorses||{}).reduce((s,a)=>s+a.length,0);
+val = 0;
+} else {
+const horses = saleData.filter(h=>h.t===tc.key);
+count = horses.length;
+val = horses.reduce((s,h)=>s+h.lv,0);
+}
+if(!count) return;
+grandCount += count;
+grandVal += val;
+bodyHtml += `<tr style="border-bottom:1px solid var(--border2)">
+<td style="padding:8px 10px">
+<span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${tc.color};margin-right:8px;vertical-align:middle"></span>
+<span style="color:var(--text)">${tc.label}</span>
+</td>
+<td style="padding:8px 10px;text-align:right;color:var(--text2);font-variant-numeric:tabular-nums">${count}</td>
+<td style="padding:8px 10px;text-align:right;color:${val>0?'var(--accent2)':'var(--text3)'};font-variant-numeric:tabular-nums">${val>0?fmt(val):'—'}</td>
+</tr>`;
+});
+
+bodyHtml += `<tr style="border-top:1px solid var(--border)">
+<td style="padding:8px 10px;font-weight:600;color:var(--text)">Total</td>
+<td style="padding:8px 10px;text-align:right;font-weight:600;color:var(--text);font-variant-numeric:tabular-nums">${grandCount}</td>
+<td style="padding:8px 10px;text-align:right;font-weight:600;color:var(--accent2);font-variant-numeric:tabular-nums">${fmt(grandVal)}</td>
+</tr></tbody></table>
+<div style="margin-top:12px;font-size:12px;color:var(--text3)">Full horse-by-horse breakdown with pricing in <strong style="color:var(--text)">Section 5 → Sale Prospects</strong></div>
+</div>`;
+} else {
+bodyHtml += `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;padding:4px 0 10px">`;
+cat.groups.forEach(g => {
+const split = sexSplit[g.region];
+let splitHtml = '';
+if(split){
+const parts = [];
+if(split.f) parts.push(`${split.f}f`);
+if(split.c) parts.push(`${split.c}c`);
+splitHtml = `<span style="font-size:12px;color:var(--text3);margin-left:6px;font-weight:400;letter-spacing:0">${parts.join(' · ')}</span>`;
+}
+bodyHtml += `<div style="background:var(--bg2);border-radius:8px;overflow:hidden">
+<div style="padding:8px 12px;border-bottom:1px solid var(--border2);display:flex;justify-content:space-between;align-items:center">
+<div>
+<span style="font-size:11px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--text2)">${g.region}${splitHtml}</span>
+${g.note ? `<div style="font-size:10px;color:var(--text3);margin-top:2px;font-style:italic;text-transform:none;letter-spacing:0">${g.note}</div>` : ''}
+</div>
+<span style="font-size:11px;color:var(--text3)">${g.horses.length}</span>
+</div>`;
+const useDamName = g.region === 'USA — 2YOs' || g.region === 'Europe — 2YOs';
+g.horses.forEach(name => {
+const display = useDamName ? horseNameWithDam(name) : horseName(name);
+bodyHtml += `<div style="padding:6px 12px;border-bottom:1px solid var(--border2);font-size:12px;color:var(--accent2);font-weight:500">${display}</div>`;
+});
+bodyHtml += `</div>`;
+});
+bodyHtml += `</div>`;
+}
+
+const totalLNJ = cat.fromSaleData ? saleData.reduce((s,h)=>s+h.lv,0) : null;
+
+section.innerHTML = `
+<div class="expand-header" onclick="toggleExpand('strat_${cat.id}')">
+<div style="display:flex;align-items:center;gap:12px">
+<div style="width:3px;height:32px;border-radius:2px;background:${cat.color};flex-shrink:0"></div>
+<div>
+<div style="font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:${cat.color}">${cat.label}</div>
+<div style="font-size:22px;font-family:var(--font-display);font-weight:400;color:var(--text);line-height:1.1">${cat.count}</div>
+</div>
+<div style="color:var(--text2);font-size:13px;max-width:640px;line-height:1.4">${cat.desc}</div>
+</div>
+<div style="display:flex;align-items:center;gap:10px;flex-shrink:0">
+${totalLNJ ? `<span style="font-size:12px;padding:3px 10px;border-radius:8px;background:${cat.soft};color:${cat.color};font-weight:500">${fmt(totalLNJ)} LNJ</span>` : ''}
+<span class="expand-chevron" style="color:${cat.color}">▾</span>
+</div>
+</div>
+<div class="expand-body"><div class="expand-content">${bodyHtml}</div></div>`;
+
+container.appendChild(section);
+});
+}
+
+buildStratCards();
+
+function buildCategories(){
+const container = document.getElementById('saleCategoriesContainer');
+container.innerHTML = '';
+catConfig.forEach(cat => {
+const horses = saleData.filter(h => h.t === cat.type);
+if(!horses.length) return;
+const totalGross = horses.reduce((s,h)=>s+h.v,0);
+const totalLNJ = horses.reduce((s,h)=>s+h.lv,0);
+sortState[cat.type] = sortState[cat.type] || 'value';
+
+const section = document.createElement('div');
+section.className = 'expand-section';
+section.id = 'cat_'+cat.type;
+
+const colts = horses.filter(h => h.s === 'Colt').length;
+const fillies = horses.filter(h => h.s === 'Filly').length;
+const sexInline = cat.type === 'yearling' && (colts || fillies)
+? ` <span style="font-size:11px;font-weight:400;color:var(--text3);letter-spacing:0">${fillies}f · ${colts}c</span>`
+: '';
+
+section.innerHTML = `
+<div class="expand-header" onclick="toggleExpand('cat_${cat.type}')">
+<h4>${cat.label}${sexInline}</h4>
+<div style="display:flex;align-items:center;gap:10px">
+<div class="expand-meta">
+<span class="tag" style="background:${cat.soft};color:${cat.color}">${horses.length} horses</span>
+<span class="tag" style="background:${cat.soft};color:${cat.color}">${fmt(totalLNJ)} LNJ</span>
+</div>
+<span class="expand-chevron">▾</span>
+</div>
+</div>
+<div class="expand-body"><div class="expand-content">
+<table class="data-table">
+<thead><tr>
+<th class="sort-hdr" data-cat="${cat.type}" data-sort="name" style="cursor:pointer;user-select:none">Horse <span class="sort-icon"></span></th>
+<th>Sex</th>
+<th>Region</th>
+<th>Sale</th>
+<th style="text-align:right" class="sort-hdr" data-cat="${cat.type}" data-sort="value" style="cursor:pointer;user-select:none">LNJ value <span class="sort-icon"></span></th>
+</tr></thead>
+<tbody id="tbody_${cat.type}"></tbody>
+</table>
+</div></div>`;
+container.appendChild(section);
+renderCatRows(cat.type, horses);
+});
+
+document.querySelectorAll('.sort-hdr').forEach(th => {
+th.style.cursor = 'pointer';
+th.style.userSelect = 'none';
+th.addEventListener('click', function(){
+const c = this.dataset.cat, s = this.dataset.sort;
+sortState[c] = sortState[c] === s ? (s==='value'?'name':'value') : s;
+const horses = saleData.filter(h=>h.t===c);
+renderCatRows(c, horses);
+document.querySelectorAll(`.sort-hdr[data-cat="${c}"] .sort-icon`).forEach(i=>i.textContent='');
+this.querySelector('.sort-icon').textContent = sortState[c]===s?' ↕':'';
+});
+});
+}
+
+const featuredHorses = new Set(['Fancy Dress Party 25','Golden Box 25']);
+
+function renderCatRows(type, horses){
+const sort = sortState[type] || 'value';
+const sorted = [...horses].sort((a,b) => sort==='name' ? a.n.localeCompare(b.n) : b.lv - a.lv);
+const tbody = document.getElementById('tbody_'+type);
+tbody.innerHTML = sorted.map(h => {
+const featured = featuredHorses.has(h.n);
+return `<tr${featured?' style="background:rgba(201,168,76,0.06)"':''}>
+<td class="highlight">${horseName(h.n)}${featured?' <span style="color:var(--gold);font-size:10px">★</span>':''}</td>
+<td>${h.s}</td>
+<td>${h.r}</td>
+<td style="color:var(--text3)">${h.d}</td>
+<td class="mono highlight" style="text-align:right">${h.lv>0?'$'+h.lv.toLocaleString():'—'}</td>
+</tr>`}).join('');
+
+document.querySelectorAll(`.sort-hdr[data-cat="${type}"] .sort-icon`).forEach(i=>i.textContent='');
+const activeHdr = document.querySelector(`.sort-hdr[data-cat="${type}"][data-sort="${sort}"]`);
+if(activeHdr) activeHdr.querySelector('.sort-icon').textContent=' ▾';
+}
+
+buildCategories();
+
+(function addRetireCard(){
+const container = document.getElementById('saleCategoriesContainer');
+const horses = [
+{n:'Defining',r:'Europe'},{n:'Envision',r:'USA'},{n:'Fact',r:'USA'},
+{n:'Finding Strength',r:'USA'},{n:'Future Fate',r:'Europe'},{n:'Gallivant',r:'USA'},
+{n:'Keyser Soze',r:'USA'},{n:'Lit',r:'USA'},{n:'Luckadoo',r:'USA'},
+{n:'Marchon',r:'USA'},{n:'Mary Goodnight',r:'USA'},{n:'Rothko',r:'USA'},
+{n:'Scotland',r:'USA'},{n:'Silverstein',r:'USA'},{n:'Siyouincanada',r:'USA'},
+{n:'Valiant',r:'USA'},{n:'Vanderbilt',r:'USA'},{n:'Wootz',r:'Europe'},
+{n:'Zeppelin',r:'USA'}
+].sort((a,b)=>a.n.localeCompare(b.n));
+const section = document.createElement('div');
+section.className = 'expand-section';
+section.id = 'cat_retire';
+section.innerHTML = `
+<div class="expand-header" onclick="toggleExpand('cat_retire')">
+<h4>Racehorses — Colts and Geldings</h4>
+<div style="display:flex;align-items:center;gap:10px">
+<div class="expand-meta">
+<span class="tag" style="background:var(--gray-soft);color:var(--text3)">${horses.length} horses</span>
+<span class="tag" style="background:var(--gray-soft);color:var(--text3)">To be retired</span>
+</div>
+<span class="expand-chevron">▾</span>
+</div>
+</div>
+<div class="expand-body"><div class="expand-content">
+<table class="data-table">
+<thead><tr>
+<th>Horse</th>
+<th>Region</th>
+<th>Sale</th>
+<th style="text-align:right">LNJ value</th>
+</tr></thead>
+<tbody>${horses.map(h=>`<tr>
+<td class="highlight">${horseName(h.n)}</td>
+<td>${h.r==='USA'?'United States':'Europe'}</td>
+<td style="color:var(--text3)">TBD</td>
+<td class="mono" style="text-align:right;color:var(--text3)">—</td>
+</tr>`).join('')}</tbody>
+</table>
+</div></div>`;
+container.appendChild(section);
+})();
+</script>
+</body>
+</html>
